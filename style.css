@@ -1,0 +1,445 @@
+body {
+    background-image: url('skittybackground.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+#toggle {
+    background-color: transparent;
+    border: none;
+    position: relative;
+    z-index: 100px;
+
+}
+.content {
+   overflow: hidden;
+    background-color: plum;
+    display: none;
+    width: fit-content;
+    padding: 20px;
+    border-color:aquamarine;
+    border-style: solid;
+}
+
+#navlinks {
+    margin-left: 0;
+    padding-left: 0;
+    padding-top: 0;
+    margin-top: 0;
+    list-style-type: none;
+    border-bottom-style: solid;
+    padding-bottom: 20px;
+    padding-left: none;
+}
+#navlinks > li{
+    padding-bottom: 10px;
+    padding-top: 0;
+    margin-top: 0;
+}
+#externallinkscontainer {
+    border-top-style: solid;
+    margin-top: 20px;
+}
+.externallinks {
+    padding-bottom:0px;
+    padding-top: 10px;
+    margin-left: 0px;
+    list-style-type: none; 
+   
+}
+#extenallinks > li {
+    padding-bottom: 10px;
+}
+body.skittymode {
+    background-image: url('skittybackground.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+body.darkmode {
+    background-image: url('skittybackgrounddark.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+}
+body.lightmode {
+    background-image: url('skittybackgroundlight.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+#homepagebanner {
+    width:100%;
+    position: relative;
+    z-index: 10;
+    padding: px;
+    margin-right: 15px;
+    border-style: solid;
+    border-width: 5px;
+    
+}
+#navigationcontainer {
+    position: absolute;
+    z-index: 100;
+    width: 100%;
+    height: auto;
+    align-items: center;
+    flex-wrap: wrap;
+    position: fixed;
+}
+#introduction {
+    padding-top: 5%;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+@keyframes introductionFade {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+#introduction {
+    animation: introductionFade 2s ease-in-out forwards;
+}
+#homepageparagraph {
+    padding-top: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    font-size: 25px;
+}
+#twitchicon {
+    padding-top: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    width: 30vw;
+    align-content: center;
+    box-shadow: 10px 10px 10px black;
+}
+
+
+
+
+
+
+
+#supernovaimage2 {
+    width: 100%;
+    height: auto;
+    border-style: solid;
+    border-color: white;
+    box-shadow: 10px 10px 10px black;
+}
+#supernovaimage2container {
+    width: 33%;
+    z-index: 20;
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+#supernovaimage3 {
+    width: 100%;
+    border-style: solid;
+    border-color: white;
+    box-shadow: 10px 10px 10px black;
+}
+#supernovaimage1 {
+    width: 100%;
+    border-style: solid;
+    border-color: white;
+    box-shadow: 10px 10px 10px black;
+}
+#supernovabiography {
+display: flex;
+margin: 5%;
+font-size: 200%
+}
+#novatricks {
+    width: fit-content;
+    display: flex;
+    justify-content:center;
+    border-style: solid;
+    align-items: center;
+    margin-right: auto;
+    margin-left: auto;
+    
+}
+#novatrickimg {
+    align-content: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+}
+#buttoncontainer {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#trick {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    width: fit-content;
+    font-size: 135%;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+
+
+#schedule {
+    background-color:mediumaquamarine;
+    margin-right: auto;
+    margin-left: auto;
+    border-style: solid;
+    border-color: black;
+}
+#schedule  td {
+    border-style: solid;
+    font-size: 150%;
+    text-align: center;
+
+}
+#scheduleid {
+    margin-top:5%;
+    margin-bottom: 2%;
+    font-size: 145%;
+    background-color: plum;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+#upcominggames {
+    margin-top: 5%;
+   
+    margin-right: auto;
+    margin-left:auto;
+    display: flex;
+    justify-content: center;
+    font-size: 150%;
+}
+#upcominggameslist {
+    margin-bottom:5%;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    font-size: 130%
+}
+#notice {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+}
+#streamhighlights {
+    width: 50%;
+    display: flex;
+    height: 30%;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
+#videoplayer {
+    width: 150%;
+    height: 100%;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    border-style: solid;
+    color: plum;
+    border-width: 10px;
+
+}
+#streamtheme {
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+    margin-top: 5%;
+    display: flex;
+    width: 50%;
+}
+#streamimage1 {
+    width: 75%;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+    align-content: center;
+    display: flex;
+    margin-top: 5%;
+    border-style: solid;
+    border-color: mediumaquamarine;
+    border-width: 10px;
+    margin-bottom: 5%;
+}
+#streamvideo {
+    width: 75%;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+    align-content: center;
+    display: flex;
+    margin-top: 5%;
+    border-style: solid;
+    border-color: plum;
+    border-width: 10px;
+    margin-bottom: 5%;
+}
+#streamimage2 {
+    width: 75%;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+    align-content: center;
+    display: flex;
+    margin-top: 5%;
+    border-style: solid;
+    border-color: mediumaquamarine;
+    border-width: 10px;
+    margin-bottom: 5%;
+}
+#streamshortsintro {
+    margin-right: auto;
+    margin-left: center;
+    font-size: 120%;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5%;
+}
+#novafortunetelling {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    z-index: 15;
+    position: relative;
+    width:50%;
+}
+#novatextbox {
+    background-color: white;
+    position: absolute;
+    display: flex;
+    top: 30%;
+    left: 55%;
+    z-index: 16;
+    width:20%;
+    height:10%;
+    border-style: solid;
+    border-color: mediumaquamarine;
+    padding: 10px;
+    color: black;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+    font-size: 3vh;
+
+}
+#generatefortune {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+}
+
+
+#quizheader {
+    margin: 2vw;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    font-size: 2vw;
+    background-image: url("asteriodanimationgif.gif");
+    width: 30vw;
+    height: 10vh;
+    padding: 20px;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-style: solid;
+}
+#quizQuestion {
+    background-color: plum;
+    width: 40vw;
+    height: 10vh;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 1vh;
+    color: black;
+    text-align: center;
+    justify-content: center;
+    font-size: 150%;
+}
+#quizansweroptions {
+    width: 50vw;
+    height: 35vh;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+#answeronebutton {
+    width: 50%;
+    height: 50%;
+    display: block;
+    font-size: 2vw;
+    
+}
+#answertwobutton {
+    width: 50%;
+    height: 50%;
+    display: block;
+   font-size: 2vw;
+}
+#answerthreebutton {
+    width: 50%;
+    height: 50%;
+    display: block;
+    font-size: 2vw;
+   
+}
+#answerfourbutton {
+    width: 50%;
+    height: 50%;
+    display: block;
+    font-size: 2vw;
+    
+}
+button:hover {
+    background-color: aquamarine
+}
+
+
